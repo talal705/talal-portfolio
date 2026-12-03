@@ -74,13 +74,13 @@ h1 em{font-style:normal;color:var(--accent)}
 .project-actions a,.project-actions button{font-size:.89rem;padding:.4rem 0}
 .project-actions a{font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.34rem}
 .project-actions button{border:0;background:transparent;color:var(--muted)}.project-actions :is(a,button):hover{color:var(--accent)}
-.about{background:#3a3a3d;color:#fff}
+.about{background:#141414 radial-gradient(circle,rgba(255,255,255,.22) 1px,transparent 1.5px) 0 0/18px 18px;color:#fff}
 .about-inner{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:11%;padding-block:clamp(3rem,5vw,5rem)}
 .about-copy>p:last-child,.contact-block p{color:#fff}.about-copy>p:last-child{max-width:34rem;margin-top:.6rem}
 .contact-block{border-inline-start:1px solid #6a6a6f;padding-inline-start:clamp(1.5rem,4vw,4rem)}
 .contact-block h3{font-size:clamp(1.6rem,2.4vw,2.5rem);letter-spacing:-.045em}
 .contact-block p{margin:.4rem 0 1.1rem}
-.contact{background:#4b1d63;color:#fff}.contact:hover{background:#5f2a7d}
+.contact{background:#8e4be0;color:#fff}.contact:hover{background:#7a38c8}
 .foot{justify-content:space-between;padding-block:1.65rem}.foot a:last-child{font-size:.88rem}
 dialog{width:min(36rem,calc(100vw - 2rem));max-height:90dvh;padding:0;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:.75rem;box-shadow:0 1.4rem 5rem #18161044}
 dialog::backdrop{background:#211e18a6}
