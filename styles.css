@@ -1,5 +1,5 @@
 @font-face{font-family:Readex;src:url("assets/readex.ttf") format("truetype");font-weight:300 700;font-display:swap}
-:root{--paper:#faf9f5;--ink:#25241f;--muted:#635f58;--line:#dcd9d0;--accent:#b94121;--orange:#ef6039;--gutter:clamp(1.15rem,5vw,5.5rem);font-family:Readex,Tahoma,Arial,sans-serif;color:var(--ink);background:var(--paper);font-synthesis:none}
+:root{--paper:#faf9f5;--ink:#25241f;--muted:#635f58;--line:#dcd9d0;--accent:#8e4be0;--orange:#8e4be0;--gutter:clamp(1.15rem,5vw,5.5rem);font-family:Readex,Tahoma,Arial,sans-serif;color:var(--ink);background:var(--paper);font-synthesis:none}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:1rem}
 body{margin:0}
